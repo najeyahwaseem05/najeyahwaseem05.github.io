@@ -11,6 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script>try{if(localStorage.getItem('mode')==='light')document.documentElement.dataset.mode='light'}catch(e){}</script>
   <link rel="stylesheet" href="css/style.css" />
   <script src="js/script.js" defer></script>
 </head>
@@ -19,12 +20,12 @@
 
   <nav class="nav" id="nav"><div class="wrap">
     <a href="index.html" class="brand">najeyah<b>.</b>dev</a>
-    <a href="index.html#projects" class="back">← Back to portfolio</a>
+    <div class="nav-end"><a href="index.html#projects" class="back">← Back to portfolio</a><button class="mode-btn" id="modeBtn" type="button" aria-label="Switch to light mode"><svg class="face" viewBox="0 0 24 24" shape-rendering="crispEdges" aria-hidden="true"><path class="skin" d="M6 2h12v2h2v2h2v12h-2v2h-2v2H6v-2H4v-2H2V6h2V4h2z"/><g class="eyes"><path d="M7 8h3v4H7zM14 8h3v4h-3z"/></g><g class="shades"><path d="M2 7h20v2h-1v3h-1v1h-5v-1h-1V9h-4v3H9v1H4v-1H3V9H2z"/><path class="shine" d="M5 9h2v1H5zM16 9h2v1h-2z"/></g><path d="M7 15h2v1h6v-1h2v2h-2v1H9v-1H7z"/></svg></button></div>
   </div></nav>
 
   <header class="ihero"><canvas id="grid" aria-hidden="true"></canvas>
     <div class="wrap" style="position:relative;z-index:1">
-      <span class="status"><i></i>Case study · Jun – Jul 2026</span>
+      <span class="status"><i></i>Case study · Jun – Jul 2025</span>
       <h1>Red teaming a language model <em>in Urdu</em></h1>
       <p class="lead">Testing the safety limits of an AI model with adversarial Urdu prompts, because guardrails tuned on English can behave differently in other languages.</p>
       <div class="meta">
@@ -91,7 +92,7 @@
     </div></section>
   </main>
 
-  <footer><div class="wrap"><span>AI Astrolabe red teaming internship · 2026</span><a class="back" href="index.html#projects">← Back to portfolio</a></div></footer>
+  <footer><div class="wrap"><span>AI Astrolabe red teaming internship · 2025</span><a class="back" href="index.html#projects">← Back to portfolio</a></div></footer>
 
   <div class="lightbox" id="lightbox"><button aria-label="Close">×</button><img src="" alt="" /></div>
 </body>

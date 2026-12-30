@@ -5,6 +5,23 @@ document.addEventListener('DOMContentLoaded', () => {
   const mouse = { x: -9999, y: -9999 };
   const lerp = (a, b, t) => a + (b - a) * t;
 
+  /* light / dark switch, remembered between visits */
+  const root = document.documentElement;
+  const modeBtn = document.getElementById('modeBtn');
+  const isLight = () => root.dataset.mode === 'light';
+  const syncMode = () => {
+    if (modeBtn) modeBtn.setAttribute('aria-label', isLight() ? 'Switch to dark mode' : 'Switch to light mode');
+    const tc = document.querySelector('meta[name="theme-color"]');
+    if (tc) tc.content = isLight() ? '#E4ECD5' : '#15130F';
+  };
+  syncMode();
+  if (modeBtn) modeBtn.addEventListener('click', () => {
+    if (isLight()) delete root.dataset.mode; else root.dataset.mode = 'light';
+    try { localStorage.setItem('mode', isLight() ? 'light' : 'dark'); } catch (e) {}
+    syncMode();
+    dispatchEvent(new Event('modechange'));
+  });
+
   /* cursor: exact-tracking square dot + reticle brackets that lock onto targets */
   const dot = document.querySelector('.cursor-dot');
   const ret = document.querySelector('.reticle');
@@ -64,8 +81,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const paint = (d, t) => {
       const s = 2.4 + t * 4.2;
       ctx.fillStyle = t > 0.02
-        ? (d.hot ? `rgba(224,118,46,${0.3 + t * 0.7})` : `rgba(160,185,92,${0.3 + t * 0.7})`)
-        : 'rgba(154,145,124,0.2)';
+        ? (d.hot ? `rgba(224,118,46,${0.3 + t * 0.7})` : `rgba(${isLight() ? '104,138,46' : '160,185,92'},${0.3 + t * 0.7})`)
+        : (isLight() ? 'rgba(84,113,31,0.22)' : 'rgba(154,145,124,0.2)');
       ctx.fillRect(d.x + d.ox - s / 2, d.y + d.oy - s / 2, s, s);
     };
     const draw = () => {
@@ -83,7 +100,7 @@ document.addEventListener('DOMContentLoaded', () => {
       requestAnimationFrame(draw);
     };
     build(); addEventListener('resize', () => { build(); if (calm) dots.forEach(d => paint(d, 0)); });
-    if (calm) dots.forEach(d => paint(d, 0));
+    if (calm) { dots.forEach(d => paint(d, 0)); addEventListener('modechange', () => { ctx.clearRect(0, 0, W, H); dots.forEach(d => paint(d, 0)); }); }
     else {
       draw();
       new IntersectionObserver(([e]) => { const was = running; running = e.isIntersecting; if (running && !was) draw(); }).observe(canvas);
@@ -149,10 +166,18 @@ document.addEventListener('DOMContentLoaded', () => {
       if (on) { c.removeAttribute('role'); c.removeAttribute('tabindex'); c.removeAttribute('aria-label'); }
       else { c.setAttribute('role', 'button'); c.setAttribute('tabindex', '0'); c.setAttribute('aria-label', 'Show project: ' + label(c)); }
     };
-    cards.forEach((c, i) => { c.style.viewTransitionName = 'proj' + i; mark(c, c.classList.contains('featured')); });
+    cards.forEach(c => { mark(c, c.classList.contains('featured')); });
     const show = card => {
       if (card.classList.contains('featured')) return;
-      const apply = () => cards.forEach(c => mark(c, c === card));
+      const old = cards.find(c => c.classList.contains('featured'));
+      /* only the two swapping cards animate, so cards hidden in the scroll list stay hidden */
+      cards.forEach((c, i) => { c.style.viewTransitionName = c === card || c === old ? 'proj' + i : 'none'; });
+      const apply = () => {
+        cards.forEach(c => mark(c, c === card));
+        const box = grid.getBoundingClientRect(), r = old.getBoundingClientRect();
+        if (r.top < box.top) grid.scrollTop -= box.top - r.top;
+        else if (r.bottom > box.bottom) grid.scrollTop += r.bottom - box.bottom;
+      };
       if (document.startViewTransition && !calm) document.startViewTransition(apply); else apply();
       if (innerWidth < 900) grid.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
     };

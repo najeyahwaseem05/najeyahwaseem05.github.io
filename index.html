@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Najeyah Waseem — Computer Science Student, Cybersecurity &amp; AI</title>
-  <meta name="description" content="Computer Science student at Effat University (general track: cybersecurity and AI) working on security, AI/ML and DevOps. Seeking a CS internship." />
+  <meta name="description" content="Computer Science student at Effat University (general track: cybersecurity and AI) working on security, AI/ML and DevOps. Seeking a CS co-op." />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -12,6 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script>try{if(localStorage.getItem('mode')==='light')document.documentElement.dataset.mode='light'}catch(e){}</script>
   <link rel="stylesheet" href="css/style.css" />
   <script src="js/script.js" defer></script>
 </head>
@@ -29,8 +30,9 @@
         <li><a href="#leadership">Leadership</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-      <button class="btn sm" data-cv>Resume</button>
-      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
+      <div class="nav-end"><button class="btn sm" data-cv>Resume</button>
+      <button class="mode-btn" id="modeBtn" type="button" aria-label="Switch to light mode"><svg class="face" viewBox="0 0 24 24" shape-rendering="crispEdges" aria-hidden="true"><path class="skin" d="M6 2h12v2h2v2h2v12h-2v2h-2v2H6v-2H4v-2H2V6h2V4h2z"/><g class="eyes"><path d="M7 8h3v4H7zM14 8h3v4h-3z"/></g><g class="shades"><path d="M2 7h20v2h-1v3h-1v1h-5v-1h-1V9h-4v3H9v1H4v-1H3V9H2z"/><path class="shine" d="M5 9h2v1H5zM16 9h2v1h-2z"/></g><path d="M7 15h2v1h6v-1h2v2h-2v1H9v-1H7z"/></svg></button>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button></div>
     </div>
   </nav>
 
@@ -38,7 +40,7 @@
     <canvas id="grid" aria-hidden="true"></canvas>
     <div class="wrap hero-grid">
       <div>
-        <div class="status"><i></i>Seeking a Computer Science internship</div>
+        <div class="status"><i></i>Seeking a Computer Science co-op</div>
         <h1>Najeyah Waseem</h1>
         <p class="typed-line"><span class="prompt">&gt;</span>I work on <span id="typer">web application security</span><span class="caret"></span></p>
         <p class="lead">Computer Science student at Effat University on the general track, covering cybersecurity and AI. I test systems, build secure infrastructure, and train machine learning models that hold up under attack.</p>
@@ -62,10 +64,10 @@
       <div class="about">
         <div>
           <p>I’m a Computer Science student at Effat University with a 3.99 GPA on the general track, which blends cybersecurity and AI. I’m building a foundation in programming, algorithm analysis and software development, and applying it to security and AI projects.</p>
-          <p>This year I completed a DevOps internship, and I’m now designing a temporal digital twin of a banking environment for my senior capstone, and doing web application penetration testing. Earlier, I red-teamed an AI language model using Urdu prompts, moving from labeler to reviewer to team recruiter.</p>
+          <p>This year I completed a DevOps internship, and I’m now building a temporal digital twin of a banking network for my senior capstone, and doing web application penetration testing. Earlier, I red-teamed an AI language model using Urdu prompts, moving from labeler to reviewer to team recruiter.</p>
           <p>I also lead on campus: I’m Student Government Vice President, and I’ve served as College of Engineering Representative and Foodie’s Club leader. I’m comfortable managing several projects and people at once.</p>
           <div class="course-list">
-            <span class="chip">Ethical Hacking</span><span class="chip">Cryptography &amp; Network Security</span><span class="chip">Digital Forensics</span><span class="chip">Governance, Risk &amp; Compliance</span><span class="chip">Computer Networks</span><span class="chip">Machine Learning</span><span class="chip">Deep Learning</span><span class="chip">Software Engineering</span><span class="chip">Artificial Intelligence</span>
+            <span class="chip">Ethical Hacking</span><span class="chip">Cryptography &amp; Network Security</span><span class="chip">Digital Forensics</span><span class="chip">Governance, Risk &amp; Compliance</span><span class="chip">Computer Networks</span><span class="chip">Data Science</span><span class="chip">Machine Learning</span><span class="chip">Deep Learning</span><span class="chip">Software Engineering</span><span class="chip">Artificial Intelligence</span>
           </div>
         </div>
         <dl class="facts">
@@ -73,7 +75,7 @@
           <div><dt>university</dt><dd>Effat University</dd></div>
           <div><dt>graduating</dt><dd>June 2027</dd></div>
           <div><dt>gpa</dt><dd>3.99 / 4.00</dd></div>
-          <div><dt>honors</dt><dd>President’s List 2025/26<br/>Dean’s List 2023–2025</dd></div>
+          <div><dt>honors</dt><dd>IEEEXtreme 20.0, 1st in EMEA<br/>President’s List 2025/26<br/>Dean’s List 2023–2025</dd></div>
           <div><dt>location</dt><dd>Jeddah, Saudi Arabia</dd></div>
         </dl>
       </div>
@@ -83,7 +85,7 @@
       <h2><small>skills</small>What I work with</h2>
       <div class="skills">
         <div class="skill-group spot tilt" style="--c:var(--green)"><h3>Security</h3><div class="chips"><span class="chip">Web app penetration testing</span><span class="chip">SQL injection</span><span class="chip">XSS</span><span class="chip">PCAP analysis</span><span class="chip">IDS tools</span><span class="chip">Adversarial ML</span><span class="chip">Data poisoning</span></div></div>
-        <div class="skill-group spot tilt" style="--c:var(--moss)"><h3>AI &amp; Data</h3><div class="chips"><span class="chip">Machine learning</span><span class="chip">XGBoost</span><span class="chip">SMOTE</span><span class="chip">Data preprocessing &amp; analysis</span><span class="chip">Google Colab</span></div></div>
+        <div class="skill-group spot tilt" style="--c:var(--moss)"><h3>AI &amp; Data</h3><div class="chips"><span class="chip">Machine learning</span><span class="chip">Deep learning</span><span class="chip">PyTorch</span><span class="chip">XGBoost</span><span class="chip">SMOTE</span><span class="chip">Data preprocessing &amp; analysis</span><span class="chip">Google Colab</span></div></div>
         <div class="skill-group spot tilt" style="--c:var(--amber)"><h3>Cloud &amp; DevOps</h3><div class="chips"><span class="chip">AWS (EC2, IAM, CloudWatch)</span><span class="chip">Docker</span><span class="chip">Security groups</span><span class="chip">Monitoring &amp; alerting</span><span class="chip">GitHub Actions</span><span class="chip">CI/CD security</span></div></div>
         <div class="skill-group spot tilt" style="--c:var(--teal)"><h3>Networking &amp; Systems</h3><div class="chips"><span class="chip">TCP/IP</span><span class="chip">Network segmentation</span><span class="chip">Wireshark</span><span class="chip">Kali Linux</span><span class="chip">VirtualBox</span></div></div>
         <div class="skill-group spot tilt" style="--c:var(--green);grid-column:1/-1"><h3>Programming languages</h3><div class="chips"><span class="chip">Python</span><span class="chip">Java</span><span class="chip">C++</span><span class="chip">JavaScript</span><span class="chip">PHP</span><span class="chip">HTML</span><span class="chip">MySQL</span><span class="chip">Assembly</span><span class="chip">Bash</span></div></div>
@@ -92,15 +94,24 @@
 
     <section class="s" id="projects"><div class="wrap">
       <h2><small>projects</small>Things I’ve built and tested</h2>
-      <p class="hint">Select a project to open it.</p>
+      <p class="hint">Select a project to open it.<span> Scroll the list to see them all.</span></p>
       <div class="projects" id="projects-grid">
         <article class="card spot tilt featured">
           <div class="top"><span class="tag live">In progress</span><span class="date">Senior capstone · Sept 2026 – present</span></div>
           <h3>Temporal Digital Twin for Incident Reconstruction in Hybrid-Cloud Banking</h3>
           <div class="body">
-            <p>A digital twin of a simulated banking environment that keeps historical network, identity, permission and policy states, and can show the environment exactly as it was at any chosen timestamp.</p>
-            <ul><li>Correlates security events with past system states to rebuild multi-stage attack timelines.</li><li>Analyses attack paths to show what routes an attacker could have used.</li></ul>
-            <div class="stack"><span>Python</span><span>PostgreSQL</span><span>Neo4j</span><span>Docker</span><span>Wazuh</span></div>
+            <p>A digital twin of a simulated hybrid-cloud banking network. It stores Docker network snapshots and events in PostgreSQL, and can reconstruct the network as it was at a chosen time.</p>
+            <ul><li>Lists what changed and flags gaps in the evidence.</li><li>Includes a FastAPI service and a React dashboard for investigators.</li><li>Next stage: attack-path analysis.</li></ul>
+            <div class="stack"><span>Python</span><span>PostgreSQL</span><span>Docker</span><span>FastAPI</span><span>React</span><span>TypeScript</span></div>
+          </div>
+        </article>
+        <article class="card spot tilt">
+          <div class="top"><span class="tag">Deep learning</span><span class="date">Sept – Dec 2026</span></div>
+          <h3>TruthLens: Lightweight AI-Generated Image Detection</h3>
+          <div class="body">
+            <p>A deep learning team project: a compact model that tells AI-generated images from real ones, built on MobileNetV3 and kept small through INT8 quantization.</p>
+            <ul><li>Averaged 96.6% accuracy on 16,000 unseen images.</li><li>Quantization made the model 3.1 times smaller.</li></ul>
+            <div class="stack"><span>Python</span><span>PyTorch</span><span>MobileNetV3</span><span>INT8 quantization</span></div>
           </div>
         </article>
         <article class="card spot tilt">
@@ -123,7 +134,7 @@
           </div>
         </article>
         <article class="card spot tilt">
-          <div class="top"><span class="tag">AI safety</span><span class="date">Jun – Jul 2026</span></div>
+          <div class="top"><span class="tag">AI safety</span><span class="date">Jun – Jul 2025</span></div>
           <h3>AI Red Teaming in Urdu</h3>
           <div class="body">
             <p>Safety-tested an AI language model with adversarial Urdu prompts, escalating strategies when the model held. Promoted from labeler to reviewer, and recruited new labelers.</p>
@@ -155,7 +166,8 @@
     <section class="s" id="experience"><div class="wrap">
       <h2><small>experience &amp; education</small>My path so far</h2>
       <div class="timeline">
-        <div class="t-item" style="--c:var(--amber)"><div class="t-date">July 2026 – Sept 2026</div><h3>DevOps Engineer Intern</h3><div class="org">ConfidencEway · Remote</div><p>Worked through 24 hands-on tasks with a DevOps team, from EC2, Docker and Nginx to CI/CD pipelines, monitoring and serverless apps on AWS, documenting each in a report.</p><a class="inline" href="devops_internship.html">Read the case study →</a></div>        <div class="t-item" style="--c:var(--amber)"><div class="t-date">Jun 2026 – Jul 2026</div><h3>AI Red Teamer: Manager, Reviewer, Labeler</h3><div class="org">AI Astrolabe · Remote</div><p>Labeled and reviewed dangerous Urdu prompts and responses to safety-test an AI language model.</p><a class="inline" href="astrolabe_internship.html">Read the case study →</a></div>
+        <div class="t-item" style="--c:var(--orange)"><div class="t-date">31 Oct – 1 Nov 2026</div><h3>IEEEXtreme 20.0: 1st in EMEA, top 10 worldwide</h3><div class="org">Team NajeyahandZainab · Effat University, Jeddah</div><p>Competed with Zainab Taha in IEEE’s global 24-hour programming competition, solving problems in C++ and finishing in the top 10 of about 8,600 teams.</p><a class="inline" href="ieeextreme.html">Read the full story →</a></div>
+        <div class="t-item" style="--c:var(--amber)"><div class="t-date">July 2026 – Sept 2026</div><h3>DevOps Engineer Intern</h3><div class="org">ConfidencEway · Remote</div><p>Worked through 24 hands-on tasks with a DevOps team, from EC2, Docker and Nginx to CI/CD pipelines, monitoring and serverless apps on AWS, documenting each in a report.</p><a class="inline" href="devops_internship.html">Read the case study →</a></div>        <div class="t-item" style="--c:var(--amber)"><div class="t-date">Jun 2025 – Jul 2025</div><h3>AI Red Teamer: Manager, Reviewer, Labeler</h3><div class="org">AI Astrolabe · Remote</div><p>Labeled and reviewed dangerous Urdu prompts and responses to safety-test an AI language model.</p><a class="inline" href="astrolabe_internship.html">Read the case study →</a></div>
         <div class="t-item" style="--c:var(--moss)"><div class="t-date">Aug 2023 – June 2027</div><h3>B.Sc. Computer Science, General Track (Cybersecurity + AI)</h3><div class="org">Effat University · Jeddah</div><p>GPA 3.99 / 4.00. President’s List 2025/26 and Dean’s List 2023–2025.</p></div>
         <div class="t-item" style="--c:var(--moss)"><div class="t-date">June 2022</div><h3>O &amp; A Levels, High School Diploma</h3><div class="org">PISJ-ES · Jeddah</div><p>Strong foundation in science, mathematics and computer science.</p></div>
       </div>
@@ -175,6 +187,7 @@
         <div class="panel spot tilt">
           <h3>Honors &amp; certifications</h3>
           <ul class="rows">
+            <li><em>2026</em><strong>IEEEXtreme 20.0</strong><span>1st place in EMEA and top 10 worldwide out of about 8,600 teams, in a team of two.</span></li>
             <li><em>2025/26</em><strong>President’s List</strong><span>GPA of 3.9 or higher across two consecutive semesters.</span></li>
             <li><em>2023–25</em><strong>Dean’s List</strong><span>GPA of 3.75 or higher across two consecutive semesters.</span></li>
             <li><em>2027</em><strong>CompTIA Security+</strong><span>In progress, targeting January 2027.</span></li>
@@ -188,8 +201,8 @@
 
     <section class="s" id="contact"><div class="wrap">
       <div class="contact spot">
-        <h2><small>contact</small>Looking for a CS intern? Let’s talk.</h2>
-        <p>I’m open to internships, research collaborations and security or AI projects. Email is the fastest way to reach me.</p>
+        <h2><small>contact</small>Looking for a CS co-op student? Let’s talk.</h2>
+        <p>I’m open to co-ops, research collaborations and security or AI projects. Email is the fastest way to reach me.</p>
         <div class="cta" style="margin:0">
           <a href="mailto:najeyah63@gmail.com" class="btn solid">Email me</a>
           <button class="btn ghost" data-cv>View CV</button>
@@ -214,27 +227,28 @@
       <div class="cv-body">
         <h2>Najeyah Waseem</h2>
         <p class="cv-role">Computer Science Student | Cybersecurity, AI &amp; Machine Learning, DevOps, Software Engineering</p>
-        <p class="cv-contact">Jeddah, Saudi Arabia · najeyah63@gmail.com · linkedin.com/in/najeyah-waseem-cs · najeyahwaseem05.github.io</p>
+        <p class="cv-contact">Jeddah, Saudi Arabia · najeyah63@gmail.com · linkedin.com/in/najeyah-waseem-cs · github.com/najeyahwaseem05 · najeyahwaseem05.github.io</p>
 
         <h3>Summary</h3>
-        <p>Computer Science student at Effat University (GPA 3.99/4.00) with a strong foundation in programming, algorithm analysis and software development, and hands-on experience building cybersecurity and AI projects. Able to lead teams and manage multiple projects at once. Actively seeking a Computer Science internship.</p>
+        <p>Computer Science student at Effat University (GPA 3.99/4.00) with hands-on experience building cybersecurity and AI projects. Proven ability to lead teams and manage multiple projects at once. Actively seeking a Computer Science co-op.</p>
 
         <h3>Education &amp; Honors</h3>
-        <div class="cv-row"><div class="cv-date">Jun 2027</div><div><h4>B.Sc. Computer Science, General Track (Cybersecurity + AI)</h4><div class=cv-sub>Effat University, Jeddah · GPA 3.99 / 4.00</div><ul><li>President’s List (2025/2026): GPA of 3.9 or higher across two consecutive semesters.</li><li>Dean’s List (2023–2025): GPA of 3.75 or higher across two consecutive semesters.</li><li>Coursework: Governance Risk and Compliance, Computer Networks, Ethical Hacking, Cryptography and Network Security, Digital Forensics, Machine Learning, Deep Learning, Software Engineering, Artificial Intelligence.</li></ul></div></div>
+        <div class="cv-row"><div class="cv-date">Jun 2027</div><div><h4>B.Sc. Computer Science, General Track (Cybersecurity + AI)</h4><div class=cv-sub>Effat University, Jeddah · GPA 3.99 / 4.00</div><ul><li>IEEEXtreme 20.0: 1st place in EMEA and top 10 worldwide out of approximately 8,600 teams (team of two).</li><li>President’s List (2025/2026): GPA of 3.9 or higher.</li><li>Dean’s List (2023–2025): GPA of 3.75 or higher.</li><li>Coursework: Governance Risk and Compliance, Computer Networks, Ethical Hacking, Cryptography and Network Security, Digital Forensics, Data Science, Machine Learning, Deep Learning, Software Engineering, Artificial Intelligence.</li></ul></div></div>
 
         <h3>Experience</h3>
-        <div class="cv-row"><div class="cv-date">July 2026 – Sept 2026</div><div><h4>DevOps Engineer Intern</h4><div class=cv-sub>ConfidencEway (Remote)</div><ul><li>Assisted with CI/CD pipelines, cloud infrastructure, automation, monitoring and troubleshooting to support reliable deployments and improve operational efficiency.</li></ul></div></div>
-        <div class="cv-row"><div class="cv-date">Jun – Jul 2026</div><div><h4>AI Red Teamer (Manager, Reviewer, Labeler)</h4><div class=cv-sub>AI Astrolabe (Remote)</div><ul><li>Labeled and reviewed dangerous Urdu prompts and responses to safety-test an AI language model.</li></ul></div></div>
+        <div class="cv-row"><div class="cv-date">July 2026 – Sept 2026</div><div><h4>DevOps Engineer Intern</h4><div class=cv-sub>ConfidencEway (Remote)</div><ul><li>Completed hands-on AWS tasks covering EC2, Docker, Nginx, GitHub Actions CI/CD, CloudWatch, and serverless apps.</li></ul></div></div>
+        <div class="cv-row"><div class="cv-date">Jun – Jul 2025</div><div><h4>AI Red Teamer (Manager, Reviewer, Labeler)</h4><div class=cv-sub>AI Astrolabe (Remote)</div><ul><li>Labeled and reviewed dangerous Urdu prompts and responses to safety-test an AI language model.</li></ul></div></div>
 
         <h3>Projects</h3>
-        <div class="cv-row"><div class="cv-date">Sept 2026 – Present</div><div><h4>Temporal Digital Twin for Incident Reconstruction in Hybrid-Cloud Banking</h4><div class=cv-sub>Senior capstone · Python, PostgreSQL, Neo4j, Docker, Wazuh</div><ul><li>Designing a temporal digital twin of a simulated hybrid-cloud banking environment that stores historical network, identity, permission and policy states and retrieves the environment as it existed at a chosen timestamp.</li><li>Developing an incident reconstruction and attack-path analysis approach that correlates security events with historical system states to rebuild multi-stage attack timelines and identify the paths an attacker could have used.</li></ul></div></div>
-        <div class="cv-row"><div class="cv-date">May 2026</div><div><h4>Web Application Penetration Testing</h4><div class=cv-sub>Kali Linux, Docker, WebSploit Labs, SQLMap</div><ul><li>Tested isolated vulnerable web apps for SQL injection and XSS, covering authentication bypass, database enumeration, and reflected and stored XSS, using manual and SQLMap-based methods.</li><li>Recommended remediation: prepared statements, output encoding and CSP.</li></ul></div></div>
-        <div class="cv-row"><div class="cv-date">May 2026</div><div><h4>Hospital Readmission Prediction</h4><div class=cv-sub>Python, XGBoost, SMOTE</div><ul><li>Built and compared six models on 71,515 patient encounters, using SMOTE and threshold tuning for class imbalance. Tuned XGBoost performed best (0.58 recall, 0.72 AUC-ROC).</li></ul></div></div>
+        <div class="cv-row"><div class="cv-date">Sept 2026 – Present</div><div><h4>Temporal Digital Twin for Incident Reconstruction in Hybrid-Cloud Banking</h4><div class=cv-sub>Senior capstone · Python, PostgreSQL, Docker, FastAPI, React, TypeScript</div><ul><li>Built a twin of a simulated hybrid-cloud banking network that stores Docker network snapshots and events in PostgreSQL, reconstructs the network at a chosen time, lists what changed, and flags gaps in the evidence.</li><li>Developed a FastAPI service and a React dashboard for investigators. Next stage: attack-path analysis.</li></ul></div></div>
+        <div class="cv-row"><div class="cv-date">Sept 2026 – Dec 2026</div><div><h4>TruthLens: Lightweight AI-Generated Image Detection</h4><div class=cv-sub>Deep learning team project · Python, PyTorch, MobileNetV3, INT8 Quantization</div><ul><li>Trained a compact detector averaging 96.6% accuracy on 16,000 unseen images; quantization made it 3.1 times smaller.</li></ul></div></div>
+        <div class="cv-row"><div class="cv-date">May 2026</div><div><h4>Web Application Penetration Testing</h4><div class=cv-sub>Kali Linux, Docker, WebSploit Labs, SQLMap</div><ul><li>Tested isolated vulnerable web apps for SQL injection and reflected and stored XSS, manually and with SQLMap, and recommended prepared statements, output encoding, and CSP as fixes.</li></ul></div></div>
+        <div class="cv-row"><div class="cv-date">May 2026</div><div><h4>Predicting 30-Day Hospital Readmission</h4><div class=cv-sub>Python, XGBoost, SMOTE</div><ul><li>Compared six models on 71,515 patient encounters; tuned XGBoost performed best (0.58 recall, 0.72 AUC-ROC).</li></ul></div></div>
 
         <h3>Technical Skills</h3>
         <dl class="cv-skills">
           <dt>Security</dt><dd>Web application penetration testing, SQL injection, XSS, PCAP analysis, IDS tools, adversarial ML / data poisoning</dd>
-          <dt>AI &amp; Data</dt><dd>Machine learning, XGBoost, SMOTE, data preprocessing and analysis, Google Colab</dd>
+          <dt>AI &amp; Data</dt><dd>Machine learning, Deep learning, PyTorch, XGBoost, SMOTE, data preprocessing and analysis, Google Colab</dd>
           <dt>Cloud &amp; DevOps</dt><dd>AWS (EC2, IAM, CloudWatch), Docker, security groups, monitoring and alerting, GitHub Actions, CI/CD security</dd>
           <dt>Networking &amp; Systems</dt><dd>TCP/IP, network segmentation, Wireshark, Kali Linux, VirtualBox</dd>
           <dt>Languages</dt><dd>Python, Java, C++, JavaScript, PHP, HTML, MySQL, Assembly, Bash</dd>

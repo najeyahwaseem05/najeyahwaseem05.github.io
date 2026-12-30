@@ -188,6 +188,8 @@ footer button:hover{color:var(--green)}
 .ihero h1{font-size:clamp(2.2rem,5.2vw,3.8rem);margin:22px 0 18px}
 .ihero h1 em{font-style:normal;color:var(--green)}
 .ihero .lead{max-width:600px}
+.lead a.person{color:var(--green);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;transition:color .2s}
+.lead a.person:hover{color:var(--amber)}
 .meta{display:flex;gap:34px;flex-wrap:wrap;margin-top:34px}
 .meta div span{display:block;font-family:var(--mono);font-size:.74rem;color:var(--dim)}
 .meta div b{font-weight:600}
